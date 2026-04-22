@@ -11,7 +11,7 @@ test.beforeAll(async () => {
 })
 
 
-test.only("ApiTestUI", async ({ page }) => {
+test("ApiTestUI", async ({ page }) => {
     page.addInitScript(value => {
         window.localStorage.setItem('token', value)
     }, token);
