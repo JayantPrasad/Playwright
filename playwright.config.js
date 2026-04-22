@@ -12,6 +12,8 @@ export default defineConfig({
     browserName: 'chromium',
     headless: false,
     reporter: 'html',
+    screenshot: 'on',
+    video: 'retain-on-failure', 
   },
 });
 

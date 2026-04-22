@@ -15,7 +15,7 @@ test('Calender test', async ({page})=>{
 
 })
 
-test.only('test', async ({ page }) => {
+test('test', async ({ page }) => {
   await page.goto('https://rahulshettyacademy.com/angularpractice/');
   await page.getByRole('link', { name: 'Home' }).click();
   await page.getByRole('link', { name: 'Shop' }).click();
