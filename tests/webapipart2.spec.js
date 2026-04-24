@@ -12,7 +12,7 @@ test.beforeAll(async({browser})=>{
   await page.pause();
 
 })
-test.only("WebApiPart2",async({browser})=>{
+test("WebApiPart2",async({browser})=>{
     const context=await browser.newContext({storageState:'state.json'})
     const page=await context.newPage()
     await page.goto('https://rahulshettyacademy.com/client/#/dashboard')   
